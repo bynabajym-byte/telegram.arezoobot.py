@@ -199,7 +199,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(
         "سلام 🌸\n"
-        "به سامانه نوبت‌دهی سالن زیبایی خوش آمدید.\n\n"
+        "به سامانه نوبت‌دهی سالن زیبایی آرزو شهابی خوش آمدید.\n\n"
         "برای رزرو نوبت یا مشاهده نوبت‌های خود یکی از گزینه‌ها را انتخاب کنید.",
         reply_markup=InlineKeyboardMarkup(keyboard),
     )

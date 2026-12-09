@@ -19,7 +19,7 @@ from telegram.ext import (
 # ---------------- تنظیمات اصلی ----------------
 
 BOT_TOKEN ="9003136004:AAGBzxTSwGWvomoyTX26ksiv5DQLGzJ02t8"
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = 470073196
 TIMEZONE = os.getenv("TIMEZONE", "Asia/Tehran")
 
 DB_NAME = "salon.db"
